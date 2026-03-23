@@ -1,0 +1,98 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background-color: $white;
+  &::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    content: "";
+    background: linear-gradient(90deg, #00b8f1 0%, #8da9b1 100%);
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 4px 4px 0px #00000021;
+  }
+  .auto__container {
+    position: static;
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 480px;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1500px
+@mixin header-xxxxlg-xxxxxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 380px;
+      }
+    }
+  }
+}
+// 1380px
+@mixin header-xxxlg-xxxxlg {
+  .header {
+    &::before {
+      height: 3px;
+    }
+    &__inner {
+      &-logo {
+        width: 280px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    &__inner {
+      padding: 24px 0;
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &::before {
+      height: 2px;
+    }
+    &__inner {
+      padding: 20px 0;
+      &-logo {
+        width: 240px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,134 @@
+.road {
+  padding: 95px 0;
+  background-color: #ebeef0;
+  &__inner {
+    &-content {
+      max-width: 1210px;
+      margin: 0 auto;
+    }
+  }
+  &Item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    &.last {
+      justify-content: center;
+    }
+    &:last-child {
+      margin: 0;
+    }
+    &__image {
+      position: relative;
+      width: 100%;
+      padding-bottom: 72%;
+      &-wrapper {
+        width: calc(50% - 70px);
+        max-width: 490px;
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__arrow {
+      width: 72px;
+      height: 350px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      h2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-weight: normal;
+        color: $white;
+      }
+    }
+    &__content {
+      width: calc(50% - 70px);
+      max-width: 490px;
+      h5 {
+        color: $primary;
+        font-weight: 500;
+        margin-bottom: 22px;
+        word-break: break-all;
+      }
+    }
+  }
+}
+// 1180px
+@mixin road-xlg-xxlg {
+  .road {
+    padding: 70px 0;
+    &Item {
+      &__arrow {
+        width: 60px;
+        height: 280px;
+      }
+    }
+  }
+}
+// 930px
+@mixin road-md-lg {
+  .road {
+    padding: 50px 0;
+    &Item {
+      &__arrow {
+        width: 52px;
+        height: 210px;
+      }
+      &__image {
+        &-wrapper {
+          width: calc(50% - 50px);
+        }
+      }
+      &__content {
+        width: calc(50% - 50px);
+        h5 {
+          margin-bottom: 12px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin road-sm-md {
+  .road {
+    &Item {
+      &__arrow {
+        width: 48px;
+        height: 190px;
+      }
+    }
+  }
+}
+// 650px
+@mixin road-sm-md-extra {
+  .road {
+    padding: 40px 0;
+    &Item {
+      &.last {
+        justify-content: flex-start;
+      }
+      &__image {
+        &-wrapper {
+          display: none;
+        }
+      }
+      &__content {
+        width: calc(100% - 65px);
+      }
+    }
+  }
+}

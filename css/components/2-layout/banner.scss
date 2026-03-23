@@ -1,0 +1,41 @@
+.banner {
+  padding: 110px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    h2 {
+      color: $primary;
+      margin-bottom: 44px;
+    }
+  }
+}
+// 1180px
+@mixin banner-xlg-xxlg {
+  .banner {
+    padding: 80px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 35px;
+      }
+      h2 {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 930px
+@mixin banner-md-lg {
+  .banner {
+    padding: 40px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+  }
+}

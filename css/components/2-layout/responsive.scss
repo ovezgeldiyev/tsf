@@ -1,0 +1,372 @@
+// 1700px
+@include xxxxxlg-xxxxxxlg {
+  @include materials-xxxxxlg-xxxxxxlg;
+}
+// 1500px
+@include xxxxlg-xxxxxlg {
+  .main {
+    padding-top: 96px;
+  }
+  .button {
+    &.secondary {
+      font-size: 20px;
+    }
+  }
+  @include header-xxxxlg-xxxxxlg;
+  @include nav-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1,
+  h2 {
+    font-size: 50px;
+    &.sm {
+      font-size: 50px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 80px;
+    }
+  }
+  h6 {
+    font-size: 20px;
+  }
+  p {
+    &.lg {
+      font-size: 28px;
+    }
+    &.big {
+      font-size: 24px;
+    }
+    &.sm {
+      font-size: 18px;
+    }
+  }
+  body {
+    font-size: 20px;
+    line-height: 140%;
+  }
+  .main {
+    padding-top: 88px;
+  }
+  .button {
+    &.primary {
+      font-size: 20px;
+      padding: 15px 38px 12px 16px;
+      &::before {
+        width: 10px;
+        height: 10px;
+      }
+    }
+    &.secondary {
+      padding: 10px 14px 6px;
+      font-size: 18px;
+    }
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+
+  // about
+  @include value-xxxlg-xxxxlg;
+  @include innovation-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  h1,
+  h2 {
+    font-size: 40px;
+    &.sm {
+      font-size: 40px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 70px;
+    }
+  }
+  h4 {
+    font-size: 28px;
+  }
+  h5 {
+    font-size: 24px;
+  }
+  h6 {
+    font-size: 18px;
+  }
+  p {
+    &.lg {
+      font-size: 22px;
+    }
+    &.big {
+      font-size: 20px;
+    }
+    &.sm {
+      font-size: 16px;
+    }
+    &.xsm {
+      font-size: 14px;
+    }
+  }
+  body {
+    font-size: 18px;
+  }
+  .video {
+    &__play {
+      width: 100px;
+      height: 100px;
+    }
+  }
+  @include hero-xlg-xxlg;
+  @include news-xlg-xxlg;
+  @include cast-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include footer-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include faq-xlg-xxlg;
+  @include banner-xlg-xxlg;
+  @include event-xlg-xxlg;
+  // okostrom
+  @include okostrom-xlg-xxlg;
+  // about
+  @include about-xlg-xxlg;
+  @include value-xlg-xxlg;
+  // feinguss
+  @include road-xlg-xxlg;
+  // industry
+  @include industry-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1,
+  h2 {
+    font-size: 35px;
+    &.sm {
+      font-size: 35px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 60px;
+    }
+  }
+  .main {
+    padding-top: 83.58px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1,
+  h2 {
+    font-size: 30px;
+    &.sm {
+      font-size: 30px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 50px;
+    }
+  }
+  h4 {
+    font-size: 24px;
+  }
+  h5 {
+    font-size: 22px;
+  }
+  h6 {
+    font-size: 16px;
+  }
+  p {
+    &.lg {
+      font-size: 20px;
+    }
+    &.big {
+      font-size: 18px;
+    }
+    &.sm {
+      font-size: 14px;
+    }
+    &.xsm {
+      font-size: 14px;
+    }
+  }
+  body {
+    font-size: 16px;
+  }
+  .button {
+    &.primary {
+      font-size: 18px;
+      padding: 15px 34px 12px 16px;
+      border-radius: 8px;
+      &::before {
+        width: 8px;
+        height: 8px;
+        right: 16px;
+      }
+    }
+  }
+  .breadcrumb {
+    top: calc(100% + 10px);
+  }
+  .video {
+    padding-bottom: 56%;
+    border-radius: 3px;
+    &__play {
+      width: 80px;
+      height: 80px;
+    }
+  }
+  @include hero-md-lg;
+  @include cast-md-lg;
+  @include contact-md-lg;
+  @include footer-md-lg;
+  @include info-md-lg;
+  @include faq-md-lg;
+  @include banner-md-lg;
+  @include event-md-lg;
+  // okostrom
+  @include okostrom-md-lg;
+  // about
+  @include about-md-lg;
+  @include innovation-md-lg;
+  // feinguss
+  @include road-md-lg;
+  // industry
+  @include industry-md-lg;
+  // materials
+  @include materials-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1,
+  h2 {
+    font-size: 25px;
+    line-height: 130%;
+    &.sm {
+      font-size: 25px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h4 {
+    font-size: 20px;
+  }
+  h5 {
+    font-size: 18px;
+  }
+  h6 {
+    font-size: 14px;
+  }
+  p {
+    &.lg {
+      font-size: 18px;
+    }
+    &.big {
+      font-size: 16px;
+    }
+  }
+  body {
+    font-size: 14px;
+  }
+  .anchor {
+    top: -60px;
+  }
+  @include hero-sm-md;
+  @include cast-sm-md;
+  @include footer-sm-md;
+  @include info-sm-md;
+  // okostrom
+  @include okostrom-sm-md;
+  // about
+  @include about-sm-md;
+  @include value-sm-md;
+  // feinguss
+  @include road-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  h3 {
+    &.big {
+      font-size: 35px;
+    }
+  }
+  @include innovation-sm-md-extra;
+  @include faq-sm-md-extra;
+  @include event-sm-md-extra;
+  // feinguss
+  @include road-sm-md-extra;
+  // industry
+  @include industry-sm-md-extra;
+  // materials
+  @include materials-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h3 {
+    &.big {
+      font-size: 44px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 16px;
+    }
+    &.big {
+      font-size: 15px;
+    }
+  }
+  .main {
+    padding-top: 70.48px;
+  }
+  .breadcrumb {
+    a {
+      font-size: 14px;
+    }
+    span {
+      margin: 0 6px;
+    }
+  }
+  .video {
+    &__play {
+      width: 55px;
+      height: 55px;
+      border-width: 1px
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include news-xsm-sm;
+  @include cast-xsm-sm;
+  @include contact-xsm-sm;
+  // industry
+  @include industry-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  // @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

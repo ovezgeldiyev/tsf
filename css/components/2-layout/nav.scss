@@ -1,0 +1,366 @@
+.nav {
+  padding: 24px 130px 0 0;
+  &__inner {
+    display: flex;
+    align-items: center;
+    &-links {
+      display: flex;
+      align-items: center;
+    }
+    li {
+      margin-right: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      &:last-child {
+        margin: 0;
+      }
+      a,
+      button {
+        color: $textColor;
+        font-family: $mainFont;
+        font-size: 24px;
+        line-height: 140%;
+        font-weight: 500;
+        padding: 36px 0 40px;
+        position: relative;
+        background-color: unset;
+        cursor: pointer;
+        transition: 0.3s ease;
+      }
+    }
+    .drop {
+      position: relative;
+      &:hover {
+        .drop {
+          &Menu {
+            opacity: 1;
+            visibility: visible;
+          }
+        }
+        & > button {
+          color: $primary;
+          &::before {
+            border-color: $primary;
+            transform: translateY(-35%) rotate(-45deg);
+          }
+        }
+      }
+      &Menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        min-width: 100%;
+        background-color: $white;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.3s ease;
+        padding: 0 30px 35px;
+        display: flex;
+        flex-direction: column;
+        li {
+          margin: 0 0 15px 0;
+          margin-bottom: 15px;
+          &:last-child {
+            margin: 0;
+          }
+          a {
+            width: 100%;
+            text-align: start;
+            padding: 0;
+            white-space: nowrap;
+            &:hover {
+              opacity: 1;
+              color: $primary;
+            }
+          }
+        }
+      }
+      & > button {
+        position: relative;
+        padding-right: 20px;
+        &::before {
+          position: absolute;
+          top: 50%;
+          right: 0;
+          content: "";
+          width: 10px;
+          height: 10px;
+          border-top: 2px solid $textColor;
+          border-right: 2px solid $textColor;
+          transform: translateY(-100%) rotate(135deg);
+          transition: 0.3s ease;
+        }
+      }
+    }
+    .button {
+      position: absolute;
+      right: 35px;
+      bottom: 40px;
+    }
+  }
+}
+.burger {
+  display: none;
+}
+// 1500px
+@mixin nav-xxxxlg-xxxxxlg {
+  .nav {
+    padding: 0;
+    &__inner {
+      &-links {
+        margin-right: 25px;
+      }
+      li {
+        a,
+        button {
+          font-size: 20px;
+          padding: 36px 0 32px;
+        }
+      }
+      .drop {
+        & > button {
+          &::before {
+            width: 8px;
+            height: 8px;
+            transform: translateY(-50%) rotate(135deg);
+          }
+        }
+      }
+      .button {
+        position: static;
+      }
+    }
+  }
+}
+// 1380px
+@mixin nav-xxxlg-xxxxlg {
+  .nav {
+    &__inner {
+      li {
+        margin-right: 20px;
+        a,
+        button {
+          font-size: 18px;
+          line-height: 100%;
+          padding: 40px 0 30px;
+        }
+      }
+      .drop {
+        &:hover {
+          & > button {
+            padding-right: 17px;
+            &::before {
+              transform: translateY(35%) rotate(-45deg);
+            }
+          }
+        }
+        & > button {
+          padding-right: 17px;
+          &::before {
+            width: 8px;
+            height: 8px;
+            transform: translateY(-40%) rotate(135deg);
+          }
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin nav-lg-xlg {
+  body.active {
+    overflow: hidden;
+  }
+  .nav {
+    position: fixed;
+    top: 83.58px;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 83.58px);
+    z-index: 9;
+    background: rgba($color: #000000, $alpha: 0.4);
+    transform: translateX(100%);
+    @include transition;
+    &.active {
+      @include transformReset;
+    }
+    &__inner {
+      flex-direction: column;
+      position: absolute;
+      justify-content: unset;
+      align-items: center;
+      box-sizing: border-box;
+      top: 0;
+      right: 0;
+      width: 100%;
+      max-width: 400px;
+      z-index: 1;
+      padding: 20px 0;
+      height: 100%;
+      overflow-y: auto;
+      background: $white;
+      &-links {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 0 40px 0;
+      }
+      &-buttons {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      li {
+        width: 100%;
+        margin: 0;
+        a,
+        button {
+          width: 100%;
+          padding: 15px 20px !important;
+          text-align: start;
+          &:hover {
+            opacity: 1;
+            background-color: rgba($textColor, 0.07);
+            color: $primary;
+          }
+        }
+      }
+      .drop {
+        display: flex;
+        flex-direction: column;
+        &:hover {
+          .drop {
+            &Menu {
+              opacity: 1;
+              visibility: visible;
+            }
+          }
+          & > button {
+            &::before {
+              border-color: unset;
+              transform: translateY(-65%) rotate(135deg);
+            }
+          }
+        }
+        & > button {
+          &.active {
+            color: $primary;
+            &::before {
+              transform: translateY(-40%) rotate(-45deg);
+              border-color: $primary;
+            }
+          }
+          &::before {
+            right: 20px;
+            transform: translateY(-65%) rotate(135deg);
+          }
+        }
+        &Menu {
+          position: relative;
+          top: unset;
+          left: unset;
+          min-width: unset;
+          width: 100%;
+          padding: 0;
+          max-height: 0;
+          overflow: hidden;
+          &.active {
+            max-height: 500px;
+            opacity: 1;
+            visibility: visible;
+          }
+          li {
+            margin: 0;
+            a {
+              padding: 15px 35px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+  .burger {
+    display: block;
+    cursor: pointer;
+    @include transition;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    &:hover {
+      opacity: 0.8;
+    }
+    &::before {
+      top: 15%;
+      width: 100%;
+      height: 3px;
+      background-color: $primary;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+      content: "";
+      position: absolute;
+      left: 50%;
+      @include transformX;
+    }
+    span {
+      top: 50%;
+      width: 100%;
+      height: 3px;
+      background-color: $primary;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+      position: absolute;
+      left: 50%;
+      @include transform;
+      @include transition;
+    }
+    &::after {
+      bottom: 15%;
+      width: 100%;
+      height: 3px;
+      background-color: $primary;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+      content: "";
+      position: absolute;
+      left: 50%;
+      @include transformX;
+    }
+    &.active {
+      &::before {
+        top: 50%;
+        -webkit-transform: translate(-50%, -50%) rotate(45deg);
+        transform: translate(-50%, -50%) rotate(45deg);
+      }
+      span {
+        opacity: 0;
+      }
+      &::after {
+        bottom: 50%;
+        -webkit-transform: translate(-50%, 50%) rotate(-45deg);
+        transform: translate(-50%, 50%) rotate(-45deg);
+      }
+    }
+  }
+}
+// 540px
+@mixin nav-xsm-sm {
+  .nav {
+    top: 70.48px;
+    height: calc(100% - 70.48px);
+  }
+  .burger {
+    width: 24px;
+    height: 24px;
+    &::before {
+      height: 2px;
+    }
+    &::after {
+      height: 2px;
+    }
+    span {
+      height: 2px;
+    }
+  }
+}

@@ -1,0 +1,193 @@
+.faq {
+  background-color: #f5f6f7;
+  padding: 110px 0;
+  &Item {
+    position: relative;
+    margin-bottom: 45px;
+    &:last-child {
+      margin: 0;
+    }
+    &::before {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      content: "";
+      background: linear-gradient(90deg, #00b8f1 0%, #8da9b1 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    &__head {
+      padding: 35px 120px 35px 35px;
+      position: relative;
+      background-color: #e5e8eb;
+      transition: 0.4s ease;
+      &.active {
+        background-color: $white;
+        color: $primary;
+        &::after {
+          border-color: $primary;
+          transform: translateY(-50%) rotate(-45deg);
+        }
+      }
+      cursor: pointer;
+      &::after {
+        position: absolute;
+        top: 50%;
+        right: 90px;
+        width: 15px;
+        height: 15px;
+        border-top: 2px solid $textColor;
+        border-right: 2px solid $textColor;
+        content: "";
+        transform: translateY(-65%) rotate(135deg);
+        transition: 0.3s ease;
+      }
+      h5 {
+        font-weight: 700;
+      }
+    }
+    &__body {
+      background-color: $white;
+      padding: 0 120px 0 35px;
+      transition: 0.4s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      &.active {
+        padding: 0 120px 60px 35px;
+        opacity: 1;
+        max-height: 500px;
+      }
+      &-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 650px;
+      }
+
+      & > p {
+        margin-bottom: 40px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &__copy {
+      display: flex;
+      align-items: center;
+      background-color: unset;
+      transition: 0.3s ease;
+      cursor: pointer;
+      span {
+        width: 40px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 15px;
+        img {
+          width: 100%;
+        }
+      }
+      p {
+        width: calc(100% - 55px);
+        color: $primary;
+        font-weight: 500;
+        text-align: start;
+      }
+    }
+  }
+}
+// 1180px
+@mixin faq-xlg-xxlg {
+  .faq {
+    padding: 80px 0;
+    &Item {
+      margin-bottom: 30px;
+    }
+  }
+}
+// 930px
+@mixin faq-md-lg {
+  .faq {
+    padding: 60px 0;
+    &Item {
+      margin-bottom: 22px;
+      &::before {
+        height: 3px;
+      }
+      &__head {
+        padding: 25px 70px 25px 25px;
+        &::after {
+          width: 12px;
+          height: 12px;
+          right: 35px;
+        }
+      }
+      &__body {
+        padding: 0 70px 0 25px;
+        &.active {
+          padding: 0 70px 30px 25px;
+        }
+        &-row {
+          max-width: 460px;
+        }
+        & > p {
+          margin-bottom: 25px;
+        }
+      }
+      &__copy {
+        span {
+          width: 30px;
+          height: 40px;
+        }
+      }
+    }
+  }
+}
+// 650px
+@mixin faq-sm-md-extra {
+  .faq {
+    padding: 40px 0;
+    &Item {
+      margin-bottom: 15px;
+      &::before {
+        height: 2px;
+      }
+      &__head {
+        padding: 20px 50px 20px 20px;
+        &::after {
+          width: 10px;
+          height: 10px;
+          right: 25px;
+        }
+      }
+      &__body {
+        padding: 0 50px 0 20px;
+        &.active {
+          padding: 0 50px 25px 20px;
+        }
+        &-row {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        & > p {
+          margin-bottom: 20px;
+        }
+      }
+      &__copy {
+        margin-bottom: 20px;
+        span {
+          width: 25px;
+          height: 35px;
+          margin-right: 10px;
+        }
+        p {
+          width: calc(100% - 35px);
+        }
+      }
+    }
+  }
+}

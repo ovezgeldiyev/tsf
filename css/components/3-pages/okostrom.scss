@@ -1,0 +1,208 @@
+.okostrom {
+  padding: 130px 0 170px;
+  &.sm {
+    padding: 130px 0;
+    .okostrom {
+      &__inner {
+        &-col {
+          width: calc(50% - 10px);
+          max-width: 690px;
+        }
+        h4 {
+          margin-bottom: 35px;
+        }
+      }
+    }
+  }
+  &.last {
+    padding: 130px 0 80px;
+    .okostrom {
+      &__inner {
+        &-col {
+          width: calc(50% - 10px);
+          max-width: 590px;
+          &:last-child {
+            max-width: 690px;
+          }
+          p {
+            max-width: 460px;
+            margin: 0 0 0 auto;
+          }
+        }
+        h4 {
+          margin-bottom: 40px;
+        }
+      }
+    }
+  }
+  &__inner {
+    &-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 50px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    &-col {
+      width: calc(50% - 30px);
+      max-width: 650px;
+    }
+    &-image {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      padding-bottom: 114%;
+      position: relative;
+      &.portrait {
+        padding-bottom: 68%;
+      }
+      &-wrapper {
+        width: 100%;
+        max-width: 525px;
+        &.portrait {
+          max-width: unset;
+        }
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    h4 {
+      margin-bottom: 50px;
+      color: $primary;
+      font-weight: normal;
+      max-width: 510px;
+    }
+    p {
+      margin-bottom: 30px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 1180px
+@mixin okostrom-xlg-xxlg {
+  .okostrom {
+    padding: 90px 0 110px;
+    &.sm {
+      padding: 90px 0;
+      .okostrom {
+        &__inner {
+          h4 {
+            margin-bottom: 20px;
+          }
+        }
+      }
+    }
+    &.last {
+      padding: 90px 0 70px;
+      .okostrom {
+        &__inner {
+          h4 {
+            margin-bottom: 20px;
+          }
+        }
+      }
+    }
+    &__inner {
+      &-row {
+        margin-bottom: 40px;
+      }
+      &-col {
+        width: calc(50% - 20px);
+      }
+      h4 {
+        margin-bottom: 35px;
+      }
+    }
+  }
+}
+// 930px
+@mixin okostrom-md-lg {
+  .okostrom {
+    padding: 70px 0;
+    &.sm {
+      padding: 60px 0;
+    }
+    &.last {
+      padding: 60px 0;
+    }
+    &__inner {
+      &-row {
+        margin-bottom: 30px;
+      }
+      &-col {
+        width: calc(50% - 15px);
+      }
+      h4 {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+// 750px
+@mixin okostrom-sm-md {
+  .okostrom {
+    padding: 60px 0 50px;
+    &.sm {
+      padding: 45px 0;
+      .okostrom {
+        &__inner {
+          &-col {
+            width: 100%;
+            max-width: unset;
+            margin: 0;
+            &:last-child {
+              order: -1;
+              margin-bottom: 25px;
+            }
+          }
+          h4 {
+            margin-bottom: 12px;
+          }
+        }
+      }
+    }
+    &.last {
+      padding: 45px 0;
+      .okostrom {
+        &__inner {
+          &-col {
+            width: 100%;
+            max-width: unset;
+            margin: 0;
+            &:last-child {
+              order: -1;
+              margin-bottom: 25px;
+            }
+            p {
+              max-width: unset;
+            }
+          }
+          h4 {
+            margin-bottom: 12px;
+          }
+        }
+      }
+    }
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin-bottom: 30px;
+      }
+      &-col {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,187 @@
+.contact {
+  background-color: $main;
+  position: relative;
+  padding: 70px 0;
+  &.last {
+    padding: 90px 0 150px;
+    .contact {
+      &__inner {
+        max-width: 1320px;
+      }
+    }
+  }
+  &__image {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      background-color: #4e788e;
+      opacity: 0.3;
+    }
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+  }
+  &Form {
+    width: calc(50% - 30px);
+    max-width: 600px;
+    &__logo {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 30px;
+      img {
+        width: 100%;
+      }
+    }
+    &__title {
+      max-width: 490px;
+      margin-bottom: 45px;
+      color: $white;
+    }
+    &__row {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 30px;
+    }
+  }
+  &Info {
+    width: calc(50% - 30px);
+    max-width: 610px;
+    padding-top: 40px;
+    &__image {
+      width: 100%;
+      position: relative;
+      padding-bottom: 92%;
+      margin-bottom: 40px;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__qr {
+      width: 45%;
+      max-width: 242px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1180px
+@mixin contact-xlg-xxlg {
+  .contact {
+    padding: 50px 0;
+    &.last {
+      padding: 60px 0 100px;
+      .contact {
+        &Form {
+          width: calc(50% - 20px);
+        }
+      }
+    }
+    &Form {
+      &__logo {
+        margin-bottom: 20px;
+        width: 44px;
+        height: 44px;
+      }
+      &__title {
+        margin-bottom: 24px;
+      }
+      &__row {
+        padding-top: 20px;
+      }
+      .captcha {
+        width: calc(50% - 10px);
+      }
+    }
+    &Info {
+      width: calc(50% - 20px);
+    }
+  }
+}
+// 930px
+@mixin contact-md-lg {
+  .contact {
+    &.last {
+      padding: 60px 0 50px;
+      .contact {
+        &Form {
+          width: 100%;
+          max-width: unset;
+        }
+      }
+    }
+    &__image {
+      display: none;
+    }
+    &__inner {
+      flex-direction: column;
+    }
+    &Form {
+      width: 100%;
+      max-width: unset;
+      .captcha {
+        width: 250px;
+      }
+    }
+    &Info {
+      width: 100%;
+      max-width: unset;
+      padding-top: 40px;
+      &__image {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 540px
+@mixin contact-xsm-sm {
+  .contact {
+    padding: 35px 0;
+    &Form {
+      &__logo {
+        width: 35px;
+        height: 35px;
+        margin-bottom: 16px;
+      }
+      &__title {
+        margin-bottom: 16px;
+      }
+      &__row {
+        flex-direction: column;
+      }
+      .button {
+        width: 100%;
+        order: -1;
+        margin-bottom: 24px;
+      }
+      .captcha {
+        width: 85%;
+        max-width: 250px;
+      }
+    }
+  }
+}
